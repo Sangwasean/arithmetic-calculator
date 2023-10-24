@@ -16,7 +16,6 @@
 /vendor/
 
 # IDE and Editor-Generated Files
-/.vscode/
 /.idea/
 .project
 .cproject
@@ -48,3 +47,5 @@ CMakeFiles/
 .vs/
 .clang/
 
+config.bat
+node_modules
